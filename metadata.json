@@ -1,0 +1,6 @@
+{
+  "name": "Sonic Studio Site Preview",
+  "description": "Interactive live preview and responsive viewport inspector for https://sonic-orpin.vercel.app/.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
